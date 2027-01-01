@@ -4,6 +4,7 @@
 
 #include "Chat.h"
 #include "Config.h"
+#include "DatabaseEnv.h"
 #include "Player.h"
 #include "QueryResult.h"
 #include "ScriptedCreature.h"
